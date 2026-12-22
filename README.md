@@ -43,8 +43,6 @@
 
 - 🧪 **c0mpl1cated.lab** — Personal cybersecurity homelab using Proxmox, Windows Server, Linux, and Active Directory
 - 🛡️ **CCDC Mini Lab** — Practice environment for system hardening and blue team defense
-- 🌐 **Co-op Game Queue Website** — A web app for friends to suggest, rate, and queue multiplayer games
-- 💡 **Ambient TV Lights Project** — ESP32/LED-based reactive lighting setup for gaming and streaming
 
 ---
 
